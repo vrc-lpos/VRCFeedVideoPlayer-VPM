@@ -139,11 +139,15 @@ jobs:
 
       - name: Commit updated docs listing to main
         run: |
+          mkdir -p /tmp/docs_out
+          cp docs/index.json /tmp/docs_out/index.json
+          cp docs/index.html /tmp/docs_out/index.html
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin main
           git checkout -B main origin/main
-          git checkout --theirs docs/index.json docs/index.html 2>/dev/null || true
+          cp /tmp/docs_out/index.json docs/index.json
+          cp /tmp/docs_out/index.html docs/index.html
           git add docs/index.json docs/index.html
           if ! git diff --cached --quiet; then
             git commit -m "chore(vpm): update listing for v${{ steps.pkg.outputs.version }}"
