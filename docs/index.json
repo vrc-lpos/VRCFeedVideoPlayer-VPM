@@ -3,5 +3,35 @@
   "id": "io.github.vrc-lpos.feed-video-player",
   "url": "https://vrc-lpos.github.io/VRCFeedVideoPlayer-VPM/index.json",
   "author": "vrc-lpos",
-  "packages": {}
+  "packages": {
+    "com.vrc-lpos.feed-video-player": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.vrc-lpos.feed-video-player",
+          "version": "1.0.0",
+          "displayName": "VRC Feed Video Player",
+          "description": "VRChat UdonSharp 短视频刷屏播放池组件：支持 10,000 固定槽位、usv2 (0x1E+0x1F) 扁平列表解析、公共大池/短码私人池切换，以及 BaseVRCVideoPlayer / ProTV / 自定义播放器万能绑定。",
+          "unity": "2022.3",
+          "author": {
+            "name": "vrc-lpos",
+            "url": "https://github.com/vrc-lpos/VRCFeedVideoPlayer-VPM"
+          },
+          "url": "https://github.com/vrc-lpos/VRCFeedVideoPlayer-VPM/releases/download/v1.0.0/com.vrc-lpos.feed-video-player-1.0.0.zip",
+          "vpmDependencies": {
+            "com.vrchat.worlds": ">=3.5.0"
+          },
+          "keywords": [
+            "vrchat",
+            "udonsharp",
+            "video",
+            "feed",
+            "protv",
+            "vpm"
+          ],
+          "license": "MIT",
+          "zipSHA256": "aa6e9579d6a086f8cb689a3fe2e1b59674c275b99b298b2af75f38d2ba84bf3b"
+        }
+      }
+    }
+  }
 }
